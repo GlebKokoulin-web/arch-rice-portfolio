@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-pixel: "Press Start 2P", monospace;
+}
+
+:root,
+[data-theme="catppuccin"] {
+  --bg-base: #11111b;
+  --bg-mantle: #181825;
+  --bg-crust: #1e1e2e;
+  --border-subtle: #313244;
+  --border-active: #b4befe;
+  --text-primary: #cdd6f4;
+  --text-secondary: #a6adc8;
+  --text-muted: #6c7086;
+  --accent-mauve: #cba6f7;
+  --accent-lavender: #b4befe;
+  --accent-blue: #89b4fa;
+  --accent-green: #a6e3a1;
+  --accent-peach: #fab387;
+  --accent-yellow: #f9e2af;
+  --accent-red: #f38ba8;
+}
+
+[data-theme="tokyo"] {
+  --bg-base: #16161e;
+  --bg-mantle: #1a1b26;
+  --bg-crust: #24283b;
+  --border-subtle: #292e42;
+  --border-active: #7aa2f7;
+  --text-primary: #c0caf5;
+  --text-secondary: #a9b1d6;
+  --text-muted: #565f89;
+  --accent-mauve: #bb9af7;
+  --accent-lavender: #7aa2f7;
+  --accent-blue: #7dcfff;
+  --accent-green: #9ece6a;
+  --accent-peach: #ff9e64;
+  --accent-yellow: #e0af68;
+  --accent-red: #f7768e;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
